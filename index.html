@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlamGlow Cosmetics</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            GlamGlow ✨
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#wishlist">Wishlist</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- Hero Section -->
+
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <h1>Glow With Confidence</h1>
+
+            <p>
+                Premium Makeup Accessories &
+                Beauty Essentials
+            </p>
+
+            <button class="shop-btn">
+                Shop Now
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Categories -->
+
+    <section class="categories">
+
+        <h2>Shop By Category</h2>
+
+        <div class="category-container">
+
+            <div class="category-card">
+                💄 Lipsticks
+            </div>
+
+            <div class="category-card">
+                🖌 Brushes
+            </div>
+
+            <div class="category-card">
+                🎨 Palettes
+            </div>
+
+            <div class="category-card">
+                ✨ Accessories
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Products -->
+
+    <section id="products" class="products-section">
+
+        <h2>Featured Products</h2>
+
+        <div class="controls">
+
+            <select id="categoryFilter"
+            onchange="filterProducts()">
+
+                <option value="all">
+                    All Categories
+                </option>
+
+                <option value="lipstick">
+                    Lipsticks
+                </option>
+
+                <option value="brush">
+                    Brushes
+                </option>
+
+                <option value="palette">
+                    Palettes
+                </option>
+
+                <option value="accessory">
+                    Accessories
+                </option>
+
+            </select>
+
+            <select id="sortOption"
+            onchange="sortProducts()">
+
+                <option value="">
+                    Sort By
+                </option>
+
+                <option value="priceLow">
+                    Price: Low to High
+                </option>
+
+                <option value="priceHigh">
+                    Price: High to Low
+                </option>
+
+                <option value="rating">
+                    Rating
+                </option>
+
+            </select>
+
+        </div>
+
+        <div id="productContainer"
+        class="product-grid">
+
+        </div>
+
+    </section>
+
+    <!-- Wishlist -->
+
+    <section id="wishlist"
+    class="wishlist-section">
+
+        <h2>My Wishlist ❤️</h2>
+
+        <ul id="wishlistItems"></ul>
+
+    </section>
+
+    <!-- Contact -->
+
+    <section id="contact"
+    class="contact-section">
+
+        <h2>Contact Us</h2>
+
+        <form id="contactForm">
+
+            <input
+            type="text"
+            id="name"
+            placeholder="Enter Your Name">
+
+            <input
+            type="email"
+            id="email"
+            placeholder="Enter Your Email">
+
+            <textarea
+            id="message"
+            rows="5"
+            placeholder="Enter Your Message">
+            </textarea>
+
+            <button type="submit">
+                Send Message
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <h3>GlamGlow Cosmetics</h3>
+
+        <p>
+            Beauty That Inspires Confidence
+        </p>
+
+        <div class="social-icons">
+
+            <i class="fab fa-instagram"></i>
+
+            <i class="fab fa-facebook"></i>
+
+            <i class="fab fa-youtube"></i>
+
+        </div>
+
+        <p>
+            © 2026 GlamGlow. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
